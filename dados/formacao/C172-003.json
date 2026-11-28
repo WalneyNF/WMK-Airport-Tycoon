@@ -1,0 +1,88 @@
+{
+  "id": "C172-003",
+  "title": "Instrumentos clássicos do Cessna 172",
+  "profession": "pilot",
+  "aircraft": "C172",
+  "passingScore": 80,
+  "questions": [
+    {
+      "id": "C172-003-1",
+      "topic": "Velocímetro",
+      "prompt": "Qual instrumento indica velocidade em relação ao ar?",
+      "options": [
+        "Altímetro",
+        "Velocímetro",
+        "Variômetro"
+      ],
+      "correct": 1,
+      "explanation": "O velocímetro usa a diferença de pressões do sistema pitot-estático.",
+      "weight": 1
+    },
+    {
+      "id": "C172-003-2",
+      "topic": "Horizonte artificial",
+      "prompt": "Qual instrumento representa a atitude de arfagem e inclinação lateral?",
+      "options": [
+        "Horizonte artificial",
+        "Bússola",
+        "Altímetro"
+      ],
+      "correct": 0,
+      "explanation": "O horizonte artificial representa a atitude, não a altitude.",
+      "weight": 1
+    },
+    {
+      "id": "C172-003-3",
+      "topic": "Altímetro",
+      "prompt": "Qual instrumento indica altitude a partir da pressão atmosférica?",
+      "options": [
+        "Tacômetro",
+        "Variômetro",
+        "Altímetro"
+      ],
+      "correct": 2,
+      "explanation": "A indicação depende da referência de pressão ajustada.",
+      "weight": 1
+    },
+    {
+      "id": "C172-003-4",
+      "topic": "Coordenador de curva",
+      "prompt": "Qual instrumento auxilia na identificação de curvas e sua coordenação?",
+      "options": [
+        "Coordenador de curva",
+        "Velocímetro",
+        "Altímetro"
+      ],
+      "correct": 0,
+      "explanation": "O indicador de derrapagem complementa a informação de curva.",
+      "weight": 1
+    },
+    {
+      "id": "C172-003-5",
+      "topic": "Indicador de direção",
+      "prompt": "Qual instrumento representa a direção indicada da aeronave?",
+      "options": [
+        "Variômetro",
+        "Indicador de direção",
+        "Tacômetro"
+      ],
+      "correct": 1,
+      "explanation": "Direção da aeronave não é necessariamente a trajetória sobre o solo.",
+      "weight": 1
+    },
+    {
+      "id": "C172-003-6",
+      "topic": "Variômetro",
+      "prompt": "Qual instrumento indica a taxa de subida ou descida?",
+      "options": [
+        "Altímetro",
+        "Horizonte artificial",
+        "Variômetro"
+      ],
+      "correct": 2,
+      "explanation": "A taxa vertical costuma ser apresentada em pés por minuto.",
+      "weight": 1
+    }
+  ],
+  "simulationOnly": true
+}

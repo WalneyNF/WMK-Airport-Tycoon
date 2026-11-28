@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "entity": "DEMO-B738",
+  "field": "wingspanM",
+  "value": null,
+  "unit": "m",
+  "sourceId": "boeing",
+  "sourceUrl": "https://www.boeing.com/commercial/airports/plan-manuals",
+  "documentRevision": null,
+  "page": null,
+  "retrievedAt": null,
+  "status": "pendente",
+  "kind": "real",
+  "redistribution": "consulta",
+  "notes": "Exemplo de estrutura, não uma medição. Preencher somente após verificar variante e página."
+}

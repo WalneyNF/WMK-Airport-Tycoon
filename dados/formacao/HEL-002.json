@@ -1,0 +1,49 @@
+{
+  "id": "HEL-002",
+  "title": "Controles básicos do helicóptero",
+  "profession": "helicopter_pilot",
+  "aircraft": "R22",
+  "passingScore": 80,
+  "questions": [
+    {
+      "id": "HEL-002-1",
+      "topic": "Cíclico",
+      "prompt": "Qual controle modifica a inclinação do disco do rotor?",
+      "options": [
+        "Pedais",
+        "Cíclico",
+        "Coletivo"
+      ],
+      "correct": 1,
+      "explanation": "O cíclico modifica a orientação do disco do rotor.",
+      "weight": 1
+    },
+    {
+      "id": "HEL-002-2",
+      "topic": "Coletivo",
+      "prompt": "Qual controle altera coletivamente o passo das pás principais?",
+      "options": [
+        "Coletivo",
+        "Pedais",
+        "Altímetro"
+      ],
+      "correct": 0,
+      "explanation": "O coletivo altera o passo das pás em conjunto.",
+      "weight": 1
+    },
+    {
+      "id": "HEL-002-3",
+      "topic": "Pedais",
+      "prompt": "Qual controle está associado à guinada e ao sistema antitorque?",
+      "options": [
+        "Cíclico",
+        "Variômetro",
+        "Pedais"
+      ],
+      "correct": 2,
+      "explanation": "Os pedais atuam no sistema de controle direcional.",
+      "weight": 1
+    }
+  ],
+  "simulationOnly": true
+}

@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "missions": [
+    {
+      "id": "C172-003",
+      "title": "Instrumentos clássicos do Cessna 172",
+      "profession": "pilot",
+      "aircraft": "C172",
+      "passingScore": 80,
+      "questions": [
+        {
+          "id": "C172-003-1",
+          "topic": "Velocímetro",
+          "prompt": "Qual instrumento indica velocidade em relação ao ar?",
+          "options": [
+            "Altímetro",
+            "Velocímetro",
+            "Variômetro"
+          ],
+          "correct": 1,
+          "explanation": "O velocímetro usa a diferença de pressões do sistema pitot-estático.",
+          "weight": 1
+        },
+        {
+          "id": "C172-003-2",
+          "topic": "Horizonte artificial",
+          "prompt": "Qual instrumento representa a atitude de arfagem e inclinação lateral?",
+          "options": [
+            "Horizonte artificial",
+            "Bússola",
+            "Altímetro"
+          ],
+          "correct": 0,
+          "explanation": "O horizonte artificial representa a atitude, não a altitude.",
+          "weight": 1
+        },
+        {
+          "id": "C172-003-3",
+          "topic": "Altímetro",
+          "prompt": "Qual instrumento indica altitude a partir da pressão atmosférica?",
+          "options": [
+            "Tacômetro",
+            "Variômetro",
+            "Altímetro"
+          ],
+          "correct": 2,
+          "explanation": "A indicação depende da referência de pressão ajustada.",
+          "weight": 1
+        },
+        {
+          "id": "C172-003-4",
+          "topic": "Coordenador de curva",
+          "prompt": "Qual instrumento auxilia na identificação de curvas e sua coordenação?",
+          "options": [
+            "Coordenador de curva",
+            "Velocímetro",
+            "Altímetro"
+          ],
+          "correct": 0,
+          "explanation": "O indicador de derrapagem complementa a informação de curva.",
+          "weight": 1
+        },
+        {
+          "id": "C172-003-5",
+          "topic": "Indicador de direção",
+          "prompt": "Qual instrumento representa a direção indicada da aeronave?",
+          "options": [
+            "Variômetro",
+            "Indicador de direção",
+            "Tacômetro"
+          ],
+          "correct": 1,
+          "explanation": "Direção da aeronave não é necessariamente a trajetória sobre o solo.",
+          "weight": 1
+        },
+        {
+          "id": "C172-003-6",
+          "topic": "Variômetro",
+          "prompt": "Qual instrumento indica a taxa de subida ou descida?",
+          "options": [
+            "Altímetro",
+            "Horizonte artificial",
+            "Variômetro"
+          ],
+          "correct": 2,
+          "explanation": "A taxa vertical costuma ser apresentada em pés por minuto.",
+          "weight": 1
+        }
+      ],
+      "simulationOnly": true
+    },
+    {
+      "id": "HEL-002",
+      "title": "Controles básicos do helicóptero",
+      "profession": "helicopter_pilot",
+      "aircraft": "R22",
+      "passingScore": 80,
+      "questions": [
+        {
+          "id": "HEL-002-1",
+          "topic": "Cíclico",
+          "prompt": "Qual controle modifica a inclinação do disco do rotor?",
+          "options": [
+            "Pedais",
+            "Cíclico",
+            "Coletivo"
+          ],
+          "correct": 1,
+          "explanation": "O cíclico modifica a orientação do disco do rotor.",
+          "weight": 1
+        },
+        {
+          "id": "HEL-002-2",
+          "topic": "Coletivo",
+          "prompt": "Qual controle altera coletivamente o passo das pás principais?",
+          "options": [
+            "Coletivo",
+            "Pedais",
+            "Altímetro"
+          ],
+          "correct": 0,
+          "explanation": "O coletivo altera o passo das pás em conjunto.",
+          "weight": 1
+        },
+        {
+          "id": "HEL-002-3",
+          "topic": "Pedais",
+          "prompt": "Qual controle está associado à guinada e ao sistema antitorque?",
+          "options": [
+            "Cíclico",
+            "Variômetro",
+            "Pedais"
+          ],
+          "correct": 2,
+          "explanation": "Os pedais atuam no sistema de controle direcional.",
+          "weight": 1
+        }
+      ],
+      "simulationOnly": true
+    },
+    {
+      "id": "CRT-001",
+      "title": "Introdução às cartas aeronáuticas",
+      "profession": "chart_specialist",
+      "aircraft": null,
+      "passingScore": 80,
+      "questions": [
+        {
+          "id": "CRT-001-1",
+          "topic": "ADC",
+          "prompt": "Qual carta representa a infraestrutura geral do aeródromo?",
+          "options": [
+            "ADC",
+            "IAC",
+            "STAR"
+          ],
+          "correct": 0,
+          "explanation": "ADC mostra pistas e demais elementos do aeródromo.",
+          "weight": 1
+        },
+        {
+          "id": "CRT-001-2",
+          "topic": "PDC",
+          "prompt": "Qual carta detalha posições de estacionamento?",
+          "options": [
+            "SID",
+            "PDC",
+            "ENRC"
+          ],
+          "correct": 1,
+          "explanation": "PDC complementa o conhecimento do pátio.",
+          "weight": 1
+        },
+        {
+          "id": "CRT-001-3",
+          "topic": "SID",
+          "prompt": "Qual carta representa uma saída por instrumentos?",
+          "options": [
+            "VAC",
+            "STAR",
+            "SID"
+          ],
+          "correct": 2,
+          "explanation": "SID descreve procedimentos publicados de saída.",
+          "weight": 1
+        },
+        {
+          "id": "CRT-001-4",
+          "topic": "STAR",
+          "prompt": "Qual carta representa uma chegada padronizada por instrumentos?",
+          "options": [
+            "STAR",
+            "ADC",
+            "PDC"
+          ],
+          "correct": 0,
+          "explanation": "STAR organiza a chegada à região terminal.",
+          "weight": 1
+        },
+        {
+          "id": "CRT-001-5",
+          "topic": "IAC",
+          "prompt": "Qual carta representa uma aproximação por instrumentos?",
+          "options": [
+            "ENRC",
+            "IAC",
+            "ADC"
+          ],
+          "correct": 1,
+          "explanation": "IAC apresenta dados de aproximação, incluindo perfil e informações complementares.",
+          "weight": 1
+        },
+        {
+          "id": "CRT-001-6",
+          "topic": "ENRC",
+          "prompt": "Qual carta está associada à navegação em rota?",
+          "options": [
+            "PDC",
+            "VAC",
+            "ENRC"
+          ],
+          "correct": 2,
+          "explanation": "ENRC representa elementos da estrutura de navegação em rota.",
+          "weight": 1
+        }
+      ],
+      "simulationOnly": true
+    }
+  ],
+  "certificates": [
+    {
+      "id": "WMK-INST-01",
+      "title": "Instrumentos analógicos",
+      "requiredMissions": [
+        "C172-003"
+      ],
+      "simulationOnly": true
+    },
+    {
+      "id": "WMK-HEL-01",
+      "title": "Controles de helicóptero",
+      "requiredMissions": [
+        "HEL-002"
+      ],
+      "simulationOnly": true
+    },
+    {
+      "id": "WMK-CRT-01",
+      "title": "Fundamentos de cartas",
+      "requiredMissions": [
+        "CRT-001"
+      ],
+      "simulationOnly": true
+    }
+  ],
+  "tracks": [
+    {
+      "id": "explorer",
+      "title": "Explorador",
+      "planned": [
+        "Experiência como passageiro",
+        "Conhecendo aeroportos"
+      ]
+    },
+    {
+      "id": "airplane",
+      "title": "Avião",
+      "planned": [
+        "C172 prático",
+        "Navegação visual",
+        "PPR virtual",
+        "PCM virtual",
+        "PLA virtual"
+      ]
+    },
+    {
+      "id": "helicopter",
+      "title": "Helicóptero",
+      "planned": [
+        "R22 prático",
+        "PPH virtual",
+        "PCH virtual"
+      ]
+    },
+    {
+      "id": "operations",
+      "title": "Profissões",
+      "planned": [
+        "ATC",
+        "Pushback",
+        "Manutenção",
+        "Despacho"
+      ]
+    }
+  ]
+}

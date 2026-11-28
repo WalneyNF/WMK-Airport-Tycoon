@@ -1,0 +1,88 @@
+{
+  "id": "CRT-001",
+  "title": "Introdução às cartas aeronáuticas",
+  "profession": "chart_specialist",
+  "aircraft": null,
+  "passingScore": 80,
+  "questions": [
+    {
+      "id": "CRT-001-1",
+      "topic": "ADC",
+      "prompt": "Qual carta representa a infraestrutura geral do aeródromo?",
+      "options": [
+        "ADC",
+        "IAC",
+        "STAR"
+      ],
+      "correct": 0,
+      "explanation": "ADC mostra pistas e demais elementos do aeródromo.",
+      "weight": 1
+    },
+    {
+      "id": "CRT-001-2",
+      "topic": "PDC",
+      "prompt": "Qual carta detalha posições de estacionamento?",
+      "options": [
+        "SID",
+        "PDC",
+        "ENRC"
+      ],
+      "correct": 1,
+      "explanation": "PDC complementa o conhecimento do pátio.",
+      "weight": 1
+    },
+    {
+      "id": "CRT-001-3",
+      "topic": "SID",
+      "prompt": "Qual carta representa uma saída por instrumentos?",
+      "options": [
+        "VAC",
+        "STAR",
+        "SID"
+      ],
+      "correct": 2,
+      "explanation": "SID descreve procedimentos publicados de saída.",
+      "weight": 1
+    },
+    {
+      "id": "CRT-001-4",
+      "topic": "STAR",
+      "prompt": "Qual carta representa uma chegada padronizada por instrumentos?",
+      "options": [
+        "STAR",
+        "ADC",
+        "PDC"
+      ],
+      "correct": 0,
+      "explanation": "STAR organiza a chegada à região terminal.",
+      "weight": 1
+    },
+    {
+      "id": "CRT-001-5",
+      "topic": "IAC",
+      "prompt": "Qual carta representa uma aproximação por instrumentos?",
+      "options": [
+        "ENRC",
+        "IAC",
+        "ADC"
+      ],
+      "correct": 1,
+      "explanation": "IAC apresenta dados de aproximação, incluindo perfil e informações complementares.",
+      "weight": 1
+    },
+    {
+      "id": "CRT-001-6",
+      "topic": "ENRC",
+      "prompt": "Qual carta está associada à navegação em rota?",
+      "options": [
+        "PDC",
+        "VAC",
+        "ENRC"
+      ],
+      "correct": 2,
+      "explanation": "ENRC representa elementos da estrutura de navegação em rota.",
+      "weight": 1
+    }
+  ],
+  "simulationOnly": true
+}

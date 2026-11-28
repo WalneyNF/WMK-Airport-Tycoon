@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "roles": [
+    {
+      "id": "voo-01",
+      "name": "Piloto",
+      "department": "voo",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-voo-01",
+      "implementation": "planned"
+    },
+    {
+      "id": "voo-02",
+      "name": "Copiloto",
+      "department": "voo",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-voo-02",
+      "implementation": "planned"
+    },
+    {
+      "id": "voo-03",
+      "name": "Controlador de torre",
+      "department": "voo",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-voo-03",
+      "implementation": "planned"
+    },
+    {
+      "id": "voo-04",
+      "name": "Controlador de solo",
+      "department": "voo",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-voo-04",
+      "implementation": "planned"
+    },
+    {
+      "id": "voo-05",
+      "name": "Controlador de aproximação",
+      "department": "voo",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-voo-05",
+      "implementation": "planned"
+    },
+    {
+      "id": "voo-06",
+      "name": "Despachante",
+      "department": "voo",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-voo-06",
+      "implementation": "planned"
+    },
+    {
+      "id": "voo-07",
+      "name": "Meteorologista",
+      "department": "voo",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-voo-07",
+      "implementation": "planned"
+    },
+    {
+      "id": "voo-08",
+      "name": "Comissário",
+      "department": "voo",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-voo-08",
+      "implementation": "planned"
+    },
+    {
+      "id": "solo-01",
+      "name": "Operador de pushback",
+      "department": "solo",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-solo-01",
+      "implementation": "planned"
+    },
+    {
+      "id": "solo-02",
+      "name": "Operador de combustível",
+      "department": "solo",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-solo-02",
+      "implementation": "planned"
+    },
+    {
+      "id": "solo-03",
+      "name": "Operador de bagagens",
+      "department": "solo",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-solo-03",
+      "implementation": "planned"
+    },
+    {
+      "id": "solo-04",
+      "name": "Operador de catering",
+      "department": "solo",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-solo-04",
+      "implementation": "planned"
+    },
+    {
+      "id": "solo-05",
+      "name": "Sinaleiro",
+      "department": "solo",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-solo-05",
+      "implementation": "planned"
+    },
+    {
+      "id": "solo-06",
+      "name": "Operador de ônibus",
+      "department": "solo",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-solo-06",
+      "implementation": "planned"
+    },
+    {
+      "id": "solo-07",
+      "name": "Operador de escadas",
+      "department": "solo",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-solo-07",
+      "implementation": "planned"
+    },
+    {
+      "id": "solo-08",
+      "name": "Técnico de limpeza",
+      "department": "solo",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-solo-08",
+      "implementation": "planned"
+    },
+    {
+      "id": "solo-09",
+      "name": "Mecânico",
+      "department": "solo",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-solo-09",
+      "implementation": "planned"
+    },
+    {
+      "id": "solo-10",
+      "name": "Bombeiro aeroportuário",
+      "department": "solo",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-solo-10",
+      "implementation": "planned"
+    },
+    {
+      "id": "solo-11",
+      "name": "Motorista de serviços",
+      "department": "solo",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-solo-11",
+      "implementation": "planned"
+    },
+    {
+      "id": "gestao-01",
+      "name": "Diretor do aeroporto",
+      "department": "gestao",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-gestao-01",
+      "implementation": "planned"
+    },
+    {
+      "id": "gestao-02",
+      "name": "Diretor da companhia",
+      "department": "gestao",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-gestao-02",
+      "implementation": "planned"
+    },
+    {
+      "id": "gestao-03",
+      "name": "Analista financeiro",
+      "department": "gestao",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-gestao-03",
+      "implementation": "planned"
+    },
+    {
+      "id": "gestao-04",
+      "name": "Engenheiro civil",
+      "department": "gestao",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-gestao-04",
+      "implementation": "planned"
+    },
+    {
+      "id": "gestao-05",
+      "name": "Engenheiro aeronáutico",
+      "department": "gestao",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-gestao-05",
+      "implementation": "planned"
+    },
+    {
+      "id": "gestao-06",
+      "name": "Gerente de manutenção",
+      "department": "gestao",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-gestao-06",
+      "implementation": "planned"
+    },
+    {
+      "id": "gestao-07",
+      "name": "Agente de check-in",
+      "department": "gestao",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-gestao-07",
+      "implementation": "planned"
+    },
+    {
+      "id": "gestao-08",
+      "name": "Agente de embarque",
+      "department": "gestao",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-gestao-08",
+      "implementation": "planned"
+    },
+    {
+      "id": "gestao-09",
+      "name": "Agente de logística",
+      "department": "gestao",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-gestao-09",
+      "implementation": "planned"
+    },
+    {
+      "id": "gestao-10",
+      "name": "Instrutor",
+      "department": "gestao",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-gestao-10",
+      "implementation": "planned"
+    },
+    {
+      "id": "gestao-11",
+      "name": "Auditor operacional",
+      "department": "gestao",
+      "possessable": true,
+      "controllerDefault": "bot",
+      "agentId": "agent-gestao-11",
+      "implementation": "planned"
+    }
+  ]
+}
