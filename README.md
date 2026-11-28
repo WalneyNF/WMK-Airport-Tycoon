@@ -140,3 +140,7 @@ Janela ampliada (96% da largura, 92% da altura), modo tela cheia, seleção de e
 
 ## V0.11 — publicação parcial
 [Núcleo e notas da torre](manuais/torre-v011.md). A distribuição ZIP completa ainda não está nesta branch.
+
+
+## V0.15 — Consolidação (publicação parcial)
+[Registro da consolidação e inventário da distribuição](manuais/consolidacao-v015.md). O pacote local completo ainda não está publicado nesta branch.

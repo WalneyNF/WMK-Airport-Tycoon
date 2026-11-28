@@ -1,0 +1,122 @@
+{
+  "version": "0.15.0",
+  "kind": "consolidacao",
+  "sections": [
+    {
+      "title": "Comece aqui",
+      "items": [
+        {
+          "title": "Manual geral",
+          "path": "manual.html"
+        },
+        {
+          "title": "Roadmap",
+          "path": "roadmap.html"
+        },
+        {
+          "title": "Pesquisa geral",
+          "path": "pesquisa.html"
+        }
+      ]
+    },
+    {
+      "title": "Operações aeroportuárias",
+      "items": [
+        {
+          "title": "Aeroporto vivo",
+          "path": "laboratorios/mundo-vivo/index.html"
+        },
+        {
+          "title": "Manual do mundo vivo",
+          "path": "laboratorios/mundo-vivo/manual.html"
+        },
+        {
+          "title": "Instrumentos da torre",
+          "path": "laboratorios/mundo-vivo/sistemas-torre.html"
+        },
+        {
+          "title": "Meteorologia e iluminação",
+          "path": "laboratorios/mundo-vivo/ambiente-manual.html"
+        },
+        {
+          "title": "Cockpit",
+          "path": "laboratorios/mundo-vivo/cockpit-manual.html"
+        },
+        {
+          "title": "Estudo da torre de Congonhas",
+          "path": "manuais/torre-estudo/index.html"
+        },
+        {
+          "title": "Procedimentos",
+          "path": "laboratorios/procedimentos/index.html"
+        },
+        {
+          "title": "Rádio ATC",
+          "path": "laboratorios/atc/manual.html"
+        }
+      ]
+    },
+    {
+      "title": "Academia e multimídia",
+      "items": [
+        {
+          "title": "Academia de Voo",
+          "path": "laboratorios/academia-voo/index.html"
+        },
+        {
+          "title": "Manual de pilotagem",
+          "path": "laboratorios/academia-voo/manual.html"
+        },
+        {
+          "title": "Academia de rádio",
+          "path": "academia/radio/index.html"
+        },
+        {
+          "title": "WMK Airport Radio",
+          "path": "laboratorios/mundo-vivo/webradio/index.html"
+        },
+        {
+          "title": "Manual Web Rádio",
+          "path": "laboratorios/mundo-vivo/webradio-manual.html"
+        }
+      ]
+    },
+    {
+      "title": "Pesquisa e engenharia",
+      "items": [
+        {
+          "title": "Biblioteca de aviação",
+          "path": "manuais/biblioteca-aviacao/index.html"
+        },
+        {
+          "title": "Navegação aérea",
+          "path": "manuais/navegacao-aerea/index.html"
+        },
+        {
+          "title": "Engenharia",
+          "path": "manuais/engenharia/index.html"
+        },
+        {
+          "title": "Studio 3D",
+          "path": "manuais/studio-3d/index.html"
+        },
+        {
+          "title": "Fontes",
+          "path": "manuais/fontes/index.html"
+        },
+        {
+          "title": "Código aberto",
+          "path": "manuais/open/index.html"
+        },
+        {
+          "title": "Data Studio",
+          "path": "manuais/data-studio/index.html"
+        },
+        {
+          "title": "Todos os manuais anteriores",
+          "path": "manuais/index.html"
+        }
+      ]
+    }
+  ]
+}
