@@ -137,3 +137,6 @@ Janela ampliada (96% da largura, 92% da altura), modo tela cheia, seleção de e
 
 ## ATC Communication Studio
 [Laboratório de conversação](laboratorios/atc/index.html) · [Manual](laboratorios/atc/manual.html). 15 roteiros, três papéis, conversão fonética, voz e instrutor IA global. Validação textual estrita, não operacional.
+
+## V0.11 — publicação parcial
+[Núcleo e notas da torre](manuais/torre-v011.md). A distribuição ZIP completa ainda não está nesta branch.
