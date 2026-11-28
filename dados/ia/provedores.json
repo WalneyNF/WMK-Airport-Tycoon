@@ -1,0 +1,37 @@
+[
+  {
+    "id": "ollama",
+    "nome": "Ollama",
+    "tipo": "ollama",
+    "modelos": [
+      "qwen3:1.7b",
+      "qwen2.5-coder:3b"
+    ]
+  },
+  {
+    "id": "groq",
+    "nome": "Groq",
+    "tipo": "groq",
+    "modelos": [
+      "openai/gpt-oss-20b"
+    ]
+  },
+  {
+    "id": "openai",
+    "nome": "OpenAI",
+    "tipo": "openai",
+    "modelos": []
+  },
+  {
+    "id": "openrouter",
+    "nome": "OpenRouter",
+    "tipo": "openrouter",
+    "modelos": []
+  },
+  {
+    "id": "gemini",
+    "nome": "Gemini",
+    "tipo": "gemini",
+    "modelos": []
+  }
+]

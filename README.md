@@ -115,3 +115,11 @@ Abra [Academia de carreira](academia/carreira/index.html). Três missões teóri
 
 ## WMK Studio
 Abra `index.html` para os novos cadastros ou `simulador.html` para o jogo original. Consulte `studio/manual.html`.
+
+## Padrão de arquitetura — revisão 1
+
+- 30 personagens do jogo e 12 especialistas IA separados no pacote local.
+- Provedor e modelo ativos globalmente; configuração gráfica.
+- [Manual de arquitetura](manuais/padrao-arquitetura.html).
+- Grupos e pipelines: catálogos reservados, ainda sem CRUD.
+- Publicação parcial: núcleo de seleção global e catálogos IA disponíveis; integração completa do Studio e assets ainda pendentes no GitHub.
