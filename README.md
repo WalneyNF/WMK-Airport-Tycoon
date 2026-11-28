@@ -1,23 +1,9 @@
-# WMK Airport Tycoon — Studio Edition
+![WMK Airport Tycoon — capa oficial](assets/branding/capa-web.webp)
 
-Plataforma gratuita e aberta de simulação aeroportuária e aprendizagem de aviação, em português.
+> **Publicação parcial:** este README descreve a distribuição ZIP ATC Studio; arquivos executáveis, áudios e assets ainda não estão todos disponíveis nesta branch. Consulte os commits para verificar a publicação.
 
-> **Publicação em andamento:** a branch main contém parte dos núcleos, cadastros e documentação. O pacote Studio local é mais completo; as funcionalidades abaixo descrevem esse pacote, não uma garantia de disponibilidade de todos os arquivos no GitHub. A identidade visual oficial será exibida após a transferência dos assets.
 
-## Visão do projeto
-
-Gestão de aeroportos e companhias, profissões assumíveis pelo jogador, academia de aviação, cartas aeronáuticas, agentes de IA e dados rastreáveis. Prioridade: conhecimento, funcionamento e acessibilidade, não competição gráfica. Licenças virtuais sem validade profissional.
-
-## Estado do pacote Studio
-
-- Cadastros CRUD de aeronaves, aeroportos e agentes com JSON e persistência local.
-- Simulador 2D preservado; chegada, taxiamento e estacionamento.
-- Academia, avaliações, certificados e documentação técnica.
-- Planejados: integração operacional dos agentes, comunicação aeronáutica, ponte aérea, mapas 3D e importação de fontes externas.
-
-## Histórico e documentação do pacote
-
-### Base SDU 0.4.3
+# WMK Airport Tycoon — SDU Edition 0.4.3
 
 Simulador educacional de administração aeroportuária, inspirado no gênero Airport CEO, com código e gráficos originais. Abra `index.html` no Chrome ou Edge. Não requer servidor, bibliotecas ou instalação.
 
@@ -116,10 +102,38 @@ Abra [Academia de carreira](academia/carreira/index.html). Três missões teóri
 ## WMK Studio
 Abra `index.html` para os novos cadastros ou `simulador.html` para o jogo original. Consulte `studio/manual.html`.
 
+## WMK AI Studio
+Execute `INICIAR-WMK.bat` (Python 3). [Central de provedores](inteligencia/index.html) · [Manual](inteligencia/manual.html). Chat por agente e preenchimento assistido por aba. Os serviços externos podem ter custos; dados reais sugeridos não são automaticamente verificados. O modo original sem IA permanece disponível.
+
+### Configuração de IA pela interface
+Abra Provedores de IA, selecione e salve o cadastro, cole a chave e clique em Salvar chave. Busque os modelos automaticamente e salve a lista. Não é necessário PowerShell nem reiniciar o servidor. Credenciais não entram no ZIP ou no JSON exportado.
+
 ## Padrão de arquitetura — revisão 1
 
-- 30 personagens do jogo e 12 especialistas IA separados no pacote local.
+- 30 personagens do jogo e 12 especialistas IA separados.
 - Provedor e modelo ativos globalmente; configuração gráfica.
 - [Manual de arquitetura](manuais/padrao-arquitetura.html).
 - Grupos e pipelines: catálogos reservados, ainda sem CRUD.
-- Publicação parcial: núcleo de seleção global e catálogos IA disponíveis; integração completa do Studio e assets ainda pendentes no GitHub.
+- Testes: `node inteligencia/test-global.cjs`.
+
+## Correção de conexão Groq
+Abra exclusivamente pelo INICIAR-WMK.bat para IA. O diagnóstico informa se o backend correto está ativo e diferencia resposta vazia, HTTP 401/403/404/429 e falhas de rede. Não exige PowerShell.
+
+## Groq Fix 2
+Cliente HTTP com identificação explícita, Accept JSON e diagnóstico de erros originais com remoção de credenciais. Testes simulados; conexão real não validada.
+
+## Chat Pro
+
+Janela ampliada (96% da largura, 92% da altura), modo tela cheia, seleção de especialistas, busca, histórico individual, Markdown seguro (subconjunto), cópia por mensagem, regeneração, exportação JSON/Markdown e tempo de resposta. Enter envia, Shift+Enter quebra linha. A configuração global e o backend Groq Fix2 permanecem inalterados. Teste: `node inteligencia/test-chat-pro.cjs`. Validação visual local pendente.
+
+## Laboratório de operações e observação
+[Operações e live](laboratorios/operacoes/index.html) · [Manual](laboratorios/operacoes/manual.html). Simulação esquemática de chegada/saída, diário local, rádio didático e consulta textual ao instrutor IA global.
+
+## Flight Dynamics Lab v0.1
+[Laboratório de voo](laboratorios/voo/index.html) · [Manual](laboratorios/voo/manual.html). 16 etapas isoladas e ciclo completo, modelo cinemático genérico, controles manuais experimentais, vistas 2D e rádio virtual. Teste: `node laboratorios/voo/test.cjs`.
+
+## Academia de rádio
+[Abrir manual interativo](academia/radio/index.html): 15 diálogos, MP3 individuais e completos em duas velocidades, glossário, exercícios e diário local. Áudios sintéticos, exemplos fictícios, não destinados à operação real.
+
+## ATC Communication Studio
+[Laboratório de conversação](laboratorios/atc/index.html) · [Manual](laboratorios/atc/manual.html). 15 roteiros, três papéis, conversão fonética, voz e instrutor IA global. Validação textual estrita, não operacional.
