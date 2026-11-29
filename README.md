@@ -1,4 +1,69 @@
-![WMK Airport Tycoon — capa oficial](assets/branding/capa-web.webp)
+# WMK Airport Tycoon — Airport 3D V14.3
+
+![Versão](https://img.shields.io/badge/release-14.3-blue) ![Licença](https://img.shields.io/badge/licença-MIT-green) ![Plataforma](https://img.shields.io/badge/plataforma-WebGL%20%7C%20Windows-0078d4)
+
+Simulador educacional de operações aeroportuárias, administração, controle de tráfego aéreo e pilotagem, inspirado no Aeroporto Santos Dumont (SBRJ). O objetivo é unir um aeroporto vivo em 3D à academia de aviação e à gestão empresarial em W$.
+
+## Download e instalação
+
+**[Baixar WMK Airport 3D V14.3 (ZIP)](https://github.com/WalneyNF/WMK-Airport-Tycoon/releases/download/14.3/WMK-Airport-3D-v14.3.zip)** · [Página da release 14.3](https://github.com/WalneyNF/WMK-Airport-Tycoon/releases/tag/14.3)
+
+1. Baixe o arquivo acima em Releases (não o ZIP automático de código-fonte).
+2. Extraia em uma pasta nova no Windows.
+3. Tenha Python 3 instalado e execute `INICIAR-WMK.bat`.
+4. Na central, abra **Aeroporto Vivo — Simulador 3D**.
+5. Utilize Chrome ou Edge com WebGL habilitado. Os mapas online e serviços de IA opcionais precisam de internet; determinados serviços requerem credenciais próprias.
+
+## Módulos e recursos da distribuição 14.3
+
+| Módulo | Recursos |
+|---|---|
+| Aeroporto Vivo 3D | Renderizador WebGL próprio, pátio, pistas, terminais, hangares e tráfego simulado |
+| Torre de controle | Instrumentos, observação e operações ATC didáticas |
+| Operações de solo | Veículos de serviço, profissionais e bots |
+| Ambiente | Meteorologia, iluminação e câmeras |
+| Academia | Formação virtual, rádio e materiais educacionais |
+| Cessna 172 | Laboratório independente de voo |
+| Boeing 737-800 | Laboratório independente com instrumentos digitais e cenário Cesium |
+| Gestão | Cadastros, frota, tripulação e economia simulada |
+| Inteligência artificial | Ferramentas e instrutores opcionais |
+| Replay | Observação e revisão das operações |
+
+### Novidades da V14.3
+
+- Continuação da base original do Aeroporto 3D V14.2, sem substituição pelo editor 2D.
+- Revisão visual de pistas, pátios, terminais e hangares.
+- Melhorias de rotação e zoom das câmeras.
+- Acesso aos laboratórios Cessna e Boeing pela central.
+
+O cenário do aeroporto principal permanece procedural; Cesium está disponível no laboratório Boeing. Os módulos de voo ainda não compartilham o estado operacional do aeroporto. A validação visual desta revisão está pendente.
+
+## Direção do projeto
+
+O aeroporto 3D é a base principal. Os simuladores de voo são módulos complementares que futuramente compartilharão aeronaves, posições, horários e operações com o aeroporto. O editor Airport Studio publicado na branch é experimental e não substitui o mundo vivo.
+
+| Etapa proposta | Objetivo |
+|---|---|
+| 14.4 | Terreno geográfico Cesium no aeroporto principal |
+| 14.5 | Terminal e hangares mais detalhados |
+| 14.6 | Aeronaves 3D e animações |
+| 14.7 | Veículos de serviço controláveis |
+| 14.8 | Integração do Cessna |
+| 14.9 | Integração do Boeing |
+| 15.0 | Estado compartilhado entre aeroporto, torre e voo |
+
+Veja o [registro de evolução 14.3](manuais/airport-3d-v143.md) e o [roadmap histórico](roadmap.html).
+
+## Distribuição e código-fonte
+
+A release contém o pacote de execução. A branch principal ainda contém apenas uma publicação parcial do código e da documentação histórica. Alguns links do histórico abaixo apontam para arquivos presentes somente nas distribuições ZIP. Não utilize a branch como se fosse a instalação completa.
+
+**Autor:** Walney Moreira Klein — walneyk@hotmail.com. Código próprio sob licença [MIT](LICENSE). Serviços externos e respectivos dados seguem suas próprias condições. Projeto educacional experimental, não certificado para instrução ou operação aeronáutica real.
+
+---
+
+<details>
+<summary>Histórico de desenvolvimento anterior à V14.3</summary>
 
 > **Publicação parcial:** este README descreve a distribuição ZIP ATC Studio; arquivos executáveis, áudios e assets ainda não estão todos disponíveis nesta branch. Consulte os commits para verificar a publicação.
 
@@ -151,3 +216,6 @@ Janela ampliada (96% da largura, 92% da altura), modo tela cheia, seleção de e
 [Portal e manuais HTML](laboratorios/flight-2027/index.html) · [Instalação](laboratorios/flight-2027/instalacao.html) · [Arquitetura](laboratorios/flight-2027/arquitetura.html) · [Plano de integração V0.16](laboratorios/flight-2027/integracao-aeroporto.html).
 
 Publicação parcial: documentação e importador versionados. O ZIP executável Flight V0.7.5 foi entregue separadamente e deve ser importado para `laboratorios/flight-2027/app/`. O importador exclui o `.env`. Não altera o motor do aeroporto e não funciona exclusivamente pelo GitHub Pages: exige servidor Python local e, opcionalmente, FSX/SimConnect e credenciais de provedores.
+
+
+</details>
