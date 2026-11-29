@@ -1,3 +1,62 @@
+# WMK Aviation Universe — Airport Tycoon V29.7
+
+![Versão](https://img.shields.io/badge/release-29.7-blue) ![Licença](https://img.shields.io/badge/licença-MIT-green) ![Plataforma](https://img.shields.io/badge/plataforma-WebGL%20%7C%20Windows-0078d4)
+
+![WMK](assets/branding/logo.png)
+
+Ecossistema experimental de simulação aeroportuária, planejamento de voo, formação virtual de pilotos e turismo aéreo panorâmico.
+
+## Download e instalação
+
+**[Baixar a distribuição V29.7 em Releases](https://github.com/WalneyNF/WMK-Airport-Tycoon/releases/tag/29.7)** · [Todas as releases](https://github.com/WalneyNF/WMK-Airport-Tycoon/releases)
+
+1. Na release 29.7, baixe o pacote ZIP de distribuição anexado (não o Source code automático).
+2. Extraia em uma pasta nova. Preserve separadamente seus arquivos de configuração e bancos pessoais.
+3. Instale Python 3, caso necessário, e execute `INICIAR-WMK.bat`.
+4. Abra a central em http://127.0.0.1:8769/ ou o [Flight Planner](http://127.0.0.1:8769/laboratorios/voo/planner.html).
+5. Use Chrome ou Edge com WebGL habilitado. Cesium e mapas online precisam de internet.
+
+## Novidades da V29.7 — Scenic World
+
+| Sistema | Recursos |
+|---|---|
+| Flight Planner | Rotas personalizadas, waypoints, biblioteca JSON, estimativas de distância e consumo |
+| Panorama Livre | Percurso automático, 19 perspectivas de câmera, movimento da cabeça pelo mouse, campo de visão ajustável |
+| Mini GPS | Zoom independente, acompanhamento, escala, nomes, rota planejada e trajetória realizada |
+| Passeio | Velocidades de 0,1× a 20×, pausa e retomada |
+| Fotografia virtual | Captura da cena, nome, descrição, coordenadas da aeronave e associação à rota |
+| Galeria | Miniaturas recolhíveis, modal ampliado, edição, exportação e importação de álbuns |
+| V29.7 | Comandos destacados de pausa, fotografia e galeria, inclusive na visão maximizada |
+
+### Primeiro passeio
+
+- Clique em **R22 · passeio rápido** ou construa seu próprio percurso.
+- Selecione **Panorama Livre** e arraste o mouse para observar a paisagem.
+- Use **+ Vista / − Vista** para zoom panorâmico, independente do GPS.
+- Escolha 0,1× para contemplação lenta ou 1× para tempo normal.
+- Clique em **PAUSAR** ou **TIRAR FOTO**; a captura pausa automaticamente o percurso.
+- Preencha nome e descrição e salve. Use **GALERIA** ou **MINIATURAS** para consultar as fotos e **RETOMAR** para continuar.
+- Ao repetir a rota, memórias próximas podem aparecer no painel lateral.
+
+As fotografias são armazenadas no IndexedDB do navegador. Exporte os álbuns regularmente para backup. As coordenadas representam a aeronave na captura, não necessariamente o objeto fotografado.
+
+## Outros módulos da distribuição
+
+Airport Studio 3D, Aeroporto Vivo, operações de solo, torre ATC, Aviation Studio, Data Studio, academia de carreira com provas e certificados virtuais, laboratórios C172/B737/R22 e Central IA.
+
+Na instalação local, consulte `roadmap.html` e `manuais/v28/index.html`, incluindo os manuais de passeio, minimapa, fotografia e memórias.
+
+## Limitações e próximos passos
+
+A navegação panorâmica é automática e didática, não uma simulação física completa. A cabine é uma representação 2D; terreno volumétrico, modelos completos de aeronaves, pesquisa geográfica mundial e integração operacional FSX/X-Plane permanecem em evolução. A captura WebGL e os mapas dependem dos provedores e do navegador. A branch principal pode conter apenas parte do projeto; utilize a distribuição da release para execução.
+
+**Autor:** Walney Moreira Klein — walneyk@hotmail.com. Código próprio sob licença [MIT](LICENSE). Serviços e dados externos seguem suas próprias condições. Certificados e procedimentos são exclusivamente recreativos e educacionais, sem validade aeronáutica profissional.
+
+---
+
+<details>
+<summary>Histórico preservado — V14.3 e versões anteriores</summary>
+
 # WMK Airport Tycoon — Airport 3D V14.3
 
 ![Versão](https://img.shields.io/badge/release-14.3-blue) ![Licença](https://img.shields.io/badge/licença-MIT-green) ![Plataforma](https://img.shields.io/badge/plataforma-WebGL%20%7C%20Windows-0078d4)
@@ -217,5 +276,7 @@ Janela ampliada (96% da largura, 92% da altura), modo tela cheia, seleção de e
 
 Publicação parcial: documentação e importador versionados. O ZIP executável Flight V0.7.5 foi entregue separadamente e deve ser importado para `laboratorios/flight-2027/app/`. O importador exclui o `.env`. Não altera o motor do aeroporto e não funciona exclusivamente pelo GitHub Pages: exige servidor Python local e, opcionalmente, FSX/SimConnect e credenciais de provedores.
 
+
+</details>
 
 </details>
