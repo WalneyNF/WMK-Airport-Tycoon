@@ -1,0 +1,14 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Instalação e testes — Flight 2027</title><style>body{background:#102735;color:#e2edf5;font:16px/1.6 system-ui;max-width:950px;margin:32px auto;padding:20px}a,h1,h2{color:#67e8f9}pre{background:#091e2a;padding:16px;overflow:auto}code{color:#9ae6b4}table{border-collapse:collapse;width:100%}td,th{border:1px solid #456;padding:8px;text-align:left}</style><nav><a href="index.html">Índice</a> · <a href="../../README.md">Projeto aeroporto</a></nav><h1>Instalação e testes — Flight 2027</h1><h2>Importação</h2><p>Na raiz do clone do aeroporto, com Python instalado, execute:</p><pre>python laboratorios/flight-2027/importar.py "C:\caminho\WMK-Flight-2027-v075-COMPLETO.zip"</pre><p>O importador cria app/ e exclui .env. Copie app/.env.example para app/.env e preencha somente no computador local.</p><pre>CESIUM_ION_TOKEN=
+GOOGLE_MAPS_API_KEY=
+TOMTOM_API_KEY=
+OPENSKY_AUTH_MODE=oauth
+OPENSKY_CLIENT_ID=
+OPENSKY_CLIENT_SECRET=
+GROQ_API_KEY=
+WMK_GROQ_MODEL=openai/gpt-oss-20b
+WMK_SEARXNG_URL=http://127.0.0.1:8888</pre><h2>Inicialização</h2><p>Feche servidores antigos nas portas 5000 e 8769. Abra FSX e execute app/INICIAR-WMK.bat. Acesse http://127.0.0.1:8769/. Conecte ao FSX e ative Cesium. Teste o modo econômico antes do fotorrealismo. Use INICIAR-SOMENTE-LEITURA.bat se não quiser enviar comandos.</p><h2>Serviços</h2><p>TomTom: ative trânsito sobre Esri/OSM, não sobre a malha Google. OpenSky: ative aeronaves; os modelos são genéricos. Groq e SearXNG: use IA / APIs. O SearXNG deve estar iniciado e aceitar JSON.</p><pre>search:
+  formats:
+    - html
+    - json</pre><h2>Regressão</h2><p>Dentro de app/, execute:</p><pre>python -m unittest discover -v
+node test_camera.cjs
+node test_axes.cjs</pre><p>Testes anteriores: 30 aprovados conforme manual da distribuição. Credenciais reais, FSX e GPU ainda precisam de validação local.</p><footer>Walney Moreira Klein — walneyk@hotmail.com · WMK Airport Tycoon</footer></html>
