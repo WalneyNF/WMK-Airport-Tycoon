@@ -144,3 +144,10 @@ Janela ampliada (96% da largura, 92% da altura), modo tela cheia, seleção de e
 
 ## V0.15 — Consolidação (publicação parcial)
 [Registro da consolidação e inventário da distribuição](manuais/consolidacao-v015.md). O pacote local completo ainda não está publicado nesta branch.
+
+
+## Flight 2027 — laboratório de mapas 3D e FSX (V0.7.5)
+
+[Portal e manuais HTML](laboratorios/flight-2027/index.html) · [Instalação](laboratorios/flight-2027/instalacao.html) · [Arquitetura](laboratorios/flight-2027/arquitetura.html) · [Plano de integração V0.16](laboratorios/flight-2027/integracao-aeroporto.html).
+
+Publicação parcial: documentação e importador versionados. O ZIP executável Flight V0.7.5 foi entregue separadamente e deve ser importado para `laboratorios/flight-2027/app/`. O importador exclui o `.env`. Não altera o motor do aeroporto e não funciona exclusivamente pelo GitHub Pages: exige servidor Python local e, opcionalmente, FSX/SimConnect e credenciais de provedores.
